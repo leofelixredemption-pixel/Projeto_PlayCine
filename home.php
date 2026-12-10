@@ -76,7 +76,7 @@
 
 
 <div class="divPrincipal" >
-    <a href="sonic.html">
+    <a href="sonic.php">
     <div class="card">
 
         <img src="IMG/Sonic1/Sonic1.png" alt="">
@@ -85,7 +85,7 @@
         <h3>Sonic: O Filme</h3>
     </div>
     </a>
-    <a href="sonic2.html">
+    <a href="sonic2.php">
     <div class="card">
         <img src="IMG/Sonic2/poster.png" alt="">
           
@@ -95,7 +95,7 @@
     </div>
     </a>
 
-    <a href="sonic3.html">
+    <a href="sonic3.php">
     <div class="card">
             <img src="IMG/Sonic3/SONIC3.png" alt="">
               
@@ -104,7 +104,7 @@
     </a>
 
 
-        <a href="sonic4.html">
+        <a href="sonic4.php">
     <div class="card">
 <img src="IMG/Sonic4/RIVAL.png" alt="">
   
@@ -114,7 +114,7 @@
     </div>
     </a>
 
-<a href="mario.html">
+<a href="mario.php">
     <div class="card">
 <img src="IMG/MarioB/bros.png" alt="">
  
@@ -123,7 +123,7 @@
     </div>
     </a>
 
-    <a href="galaxy.html">
+    <a href="galaxy.php">
     <div class="card">
         <img src="IMG/MarioB/galaxy2.png" alt="">
          
@@ -132,7 +132,7 @@
     </div>
     </a>
 
-    <a href="fnaf1.html">
+    <a href="fnaf1.php">
     <div class="card">
          <img src="IMG/FNAF/poster1.png" alt="">
            
@@ -142,7 +142,7 @@
     </div>
     </a>
 
-       <a href="fnaf2.html">
+       <a href="fnaf2.php">
       <div class="card">
          <img src="IMG/FNAF/poster2.png" alt="">
           
@@ -152,7 +152,7 @@
     </div>
     </a>
 
-      <a href="kombat.html">
+      <a href="kombat.php">
       <div class="card">
          <img src="IMG/OUTROZ/KOMBAT.png" alt="">
          <h3>Mortal Kombat</h3>
@@ -161,7 +161,7 @@
     </div>
     </a>
 
-    <a href="birds.html">
+    <a href="birds.php">
       <div class="card">
          <img src="IMG/OUTROZ/BIRDS.png" alt="">
          <h3>Angry Birds </h3>
@@ -170,7 +170,7 @@
     </div>
     </a>
 
-    <a href="Picachu.html">
+    <a href="Picachu.php">
        <div class="card">
          <img src="IMG/Picachu/detitivePoster.png" alt="">
          <h3>Detetive Pikachu</h3>
@@ -179,14 +179,14 @@
     </div>
     </a>
 
-    <a href="uncharted.html">
+    <a href="uncharted.php">
     <div class="card">
          <img src="UNCHARTED/UNCHATED.png" alt="">
          <h3>Uncharted</h3>
 
 
     </div>
-    </a>
+</a>
 
 
 
